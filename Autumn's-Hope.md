@@ -1,0 +1,1 @@
+Autumn's Hope is an open-world, loot based adventure game currently being developed by British game design company, C0rrupt. As of 2017 the game is still in the idea phase and is preparing for alpha development. 
